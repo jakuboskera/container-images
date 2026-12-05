@@ -1,4 +1,4 @@
-FROM alpine:3.15.4
+FROM alpine:3.25.0
 
 ARG CREATED
 ARG VCS_REF
